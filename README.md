@@ -378,3 +378,12 @@ https://img.shields.io/badge/Join-Discord-7289DA
 </div>---
 
 Disclaimer: This is a research project. All simulations are theoretical and based on current understanding of quantum mechanics and engineering constraints. Actual implementation requires significant technological advancements and international cooperation.
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. COMPREHENSIVE DEEP DIVE INTO ALL POSSIBILITIES`
+2. `2. TECHNICAL SPECIFICATIONS`
+3. `3. TECHNICAL IMPLEMENTATION`
+4. `4. WHITEPAPER`
